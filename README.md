@@ -2,7 +2,9 @@
 
 ## 1. What libCEED is
 
-libCEED is a lightweight C99 library for expressing and applying the linear (and nonlinear) operators that arise in high-order, element-based discretizations of partial differential equations (PDEs). It is developed as part of the Center for Efficient Exascale Discretizations (CEED), one of the co-design centers of the US Department of Energy's Exascale Computing Project (ECP). CEED is a multi-institution effort, and libCEED is its central low-level component.
+[libCEED](https://ceed.exascaleproject.org/software/) is a lightweight C99 library for expressing and applying the linear (and nonlinear) operators that arise in high-order, element-based discretizations of partial differential equations (PDEs). It is developed as part of the Center for Efficient Exascale Discretizations (CEED), one of the co-design centers of the US Department of Energy's Exascale Computing Project (ECP). CEED is a multi-institution effort, and libCEED is its central low-level component.
+
+[libCEED on GitHub](https://github.com/ceed/libceed)
 
 The library does not solve PDEs by itself. It provides a *purely algebraic* description of an operator together with optimized implementations of how to apply that operator to a vector. Higher-level codes (finite element frameworks, solvers, time integrators) call libCEED wherever they would otherwise perform a matrix-vector product with an assembled sparse matrix.
 
